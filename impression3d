@@ -1,5 +1,23 @@
 impression3d/
+│
 ├── index.html
-├── style.css
-├── script.js
-└── images/
+├── devis.html
+├── galerie.html
+├── contact.html
+├── mentions-legales.html
+│
+├── css/
+│   └── style.css
+│
+├── js/
+│   ├── main.js
+│   └── calculateur.js
+│
+├── images/
+│   ├── logo.svg
+│   ├── hero.jpg
+│   ├── galerie1.jpg
+│   ├── galerie2.jpg
+│   └── galerie3.jpg
+│
+└── favicon.ico
